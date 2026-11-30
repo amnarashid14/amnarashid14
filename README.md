@@ -104,8 +104,8 @@ class Amna:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-amnarashid14-181717?style=for-the-badge&logo=github)](https://github.com/amnarashid14)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amna-rashid-3b714a2a6/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amnarashid14102007@gmail.com)
 
 *"Code is like teaching: the best version is the one anyone can understand."* ✨
 
